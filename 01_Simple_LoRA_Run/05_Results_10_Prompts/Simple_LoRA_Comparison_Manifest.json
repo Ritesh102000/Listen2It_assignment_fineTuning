@@ -1,0 +1,82 @@
+[
+  {
+    "index": 1,
+    "prompt": "Naruto Uzumaki eating ramen",
+    "seed": 1042,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_01.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_01.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_01.jpg"
+  },
+  {
+    "index": 2,
+    "prompt": "Bill Gates in Naruto style",
+    "seed": 1043,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_02.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_02.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_02.jpg"
+  },
+  {
+    "index": 3,
+    "prompt": "A boy with blue eyes in Naruto style",
+    "seed": 1044,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_03.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_03.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_03.jpg"
+  },
+  {
+    "index": 4,
+    "prompt": "A woman scientist in Naruto style",
+    "seed": 1045,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_04.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_04.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_04.jpg"
+  },
+  {
+    "index": 5,
+    "prompt": "A samurai standing in heavy rain in Naruto style",
+    "seed": 1046,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_05.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_05.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_05.jpg"
+  },
+  {
+    "index": 6,
+    "prompt": "A futuristic city at sunset in Naruto style",
+    "seed": 1047,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_06.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_06.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_06.jpg"
+  },
+  {
+    "index": 7,
+    "prompt": "A red sports car driving through a village in Naruto style",
+    "seed": 1048,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_07.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_07.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_07.jpg"
+  },
+  {
+    "index": 8,
+    "prompt": "A cat sitting on a rooftop in Naruto style",
+    "seed": 1049,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_08.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_08.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_08.jpg"
+  },
+  {
+    "index": 9,
+    "prompt": "Two ninjas fighting in a forest in Naruto style",
+    "seed": 1050,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_09.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_09.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_09.jpg"
+  },
+  {
+    "index": 10,
+    "prompt": "An astronaut walking on Mars in Naruto style",
+    "seed": 1051,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/base/base_10.png",
+    "simple_lora_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/simple_lora/simple_lora_10.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_simple_lora/comparison_10/side_by_side/simple_lora_comparison_10.jpg"
+  }
+]

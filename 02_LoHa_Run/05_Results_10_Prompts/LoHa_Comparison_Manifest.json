@@ -1,0 +1,82 @@
+[
+  {
+    "index": 1,
+    "prompt": "Naruto Uzumaki eating ramen",
+    "seed": 1042,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_01.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_01.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_01.jpg"
+  },
+  {
+    "index": 2,
+    "prompt": "Bill Gates in Naruto style",
+    "seed": 1043,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_02.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_02.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_02.jpg"
+  },
+  {
+    "index": 3,
+    "prompt": "A boy with blue eyes in Naruto style",
+    "seed": 1044,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_03.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_03.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_03.jpg"
+  },
+  {
+    "index": 4,
+    "prompt": "A woman scientist in Naruto style",
+    "seed": 1045,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_04.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_04.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_04.jpg"
+  },
+  {
+    "index": 5,
+    "prompt": "A samurai standing in heavy rain in Naruto style",
+    "seed": 1046,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_05.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_05.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_05.jpg"
+  },
+  {
+    "index": 6,
+    "prompt": "A futuristic city at sunset in Naruto style",
+    "seed": 1047,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_06.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_06.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_06.jpg"
+  },
+  {
+    "index": 7,
+    "prompt": "A red sports car driving through a village in Naruto style",
+    "seed": 1048,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_07.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_07.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_07.jpg"
+  },
+  {
+    "index": 8,
+    "prompt": "A cat sitting on a rooftop in Naruto style",
+    "seed": 1049,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_08.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_08.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_08.jpg"
+  },
+  {
+    "index": 9,
+    "prompt": "Two ninjas fighting in a forest in Naruto style",
+    "seed": 1050,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_09.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_09.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_09.jpg"
+  },
+  {
+    "index": 10,
+    "prompt": "An astronaut walking on Mars in Naruto style",
+    "seed": 1051,
+    "base_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/base/base_10.png",
+    "loha_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/loha/loha_10.png",
+    "comparison_image": "/content/drive/MyDrive/sdxl_naruto_loha/comparison_10/side_by_side/comparison_10.jpg"
+  }
+]

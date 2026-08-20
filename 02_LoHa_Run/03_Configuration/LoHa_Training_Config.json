@@ -1,0 +1,24 @@
+{
+  "base_model": "stabilityai/stable-diffusion-xl-base-1.0",
+  "dataset": "lambda/naruto-blip-captions",
+  "resolution": 1024,
+  "seed": 42,
+  "loha_rank": 8,
+  "loha_alpha": 8,
+  "target_modules": [
+    "to_k",
+    "to_q",
+    "to_v",
+    "to_out.0",
+    "proj_in",
+    "proj_out"
+  ],
+  "train_batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "effective_batch_size": 4,
+  "max_train_steps": 800,
+  "learning_rate": 5e-05,
+  "warmup_steps": 50,
+  "min_snr_gamma": 5.0,
+  "checkpoint_every": 50
+}

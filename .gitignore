@@ -1,0 +1,73 @@
+# macOS and editor files
+.DS_Store
+._*
+.Rhistory
+.RData
+*.swp
+*.swo
+*~
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Jupyter and Colab temporary files
+.ipynb_checkpoints/
+.config/
+
+# Download and framework caches
+.cache/
+cache/
+huggingface/
+.huggingface/
+datasets_cache/
+model_cache/
+
+# Intermediate training data cached during preprocessing
+cached_latents/
+latents_cache/
+text_embeddings_cache/
+precomputed_latents/
+precomputed_embeddings/
+
+# Intermediate checkpoints and experiment trackers
+checkpoint-*/
+checkpoints/
+wandb/
+runs/
+lightning_logs/
+tensorboard/
+
+# Temporary render, export, and office files
+tmp/
+temp/
+qa/
+rendered/
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.temp
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Keep all final submission artifacts, including:
+# - *.ipynb training and inference notebooks
+# - *.safetensors final adapter weights
+# - *.csv and *.json logs/configurations
+# - *.docx documentation
+# - generated comparison images

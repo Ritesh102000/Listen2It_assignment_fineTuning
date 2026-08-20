@@ -1,0 +1,72 @@
+[
+  {
+    "index": 1,
+    "prompt": "Naruto Uzumaki eating ramen",
+    "seed": 1042,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_01.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_01.png"
+  },
+  {
+    "index": 2,
+    "prompt": "Bill Gates in Naruto style",
+    "seed": 1043,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_02.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_02.png"
+  },
+  {
+    "index": 3,
+    "prompt": "A boy with blue eyes in Naruto style",
+    "seed": 1044,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_03.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_03.png"
+  },
+  {
+    "index": 4,
+    "prompt": "A woman scientist in Naruto style",
+    "seed": 1045,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_04.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_04.png"
+  },
+  {
+    "index": 5,
+    "prompt": "A samurai standing in heavy rain in Naruto style",
+    "seed": 1046,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_05.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_05.png"
+  },
+  {
+    "index": 6,
+    "prompt": "A futuristic city at sunset in Naruto style",
+    "seed": 1047,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_06.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_06.png"
+  },
+  {
+    "index": 7,
+    "prompt": "A red sports car driving through a village in Naruto style",
+    "seed": 1048,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_07.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_07.png"
+  },
+  {
+    "index": 8,
+    "prompt": "A cat sitting on a rooftop in Naruto style",
+    "seed": 1049,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_08.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_08.png"
+  },
+  {
+    "index": 9,
+    "prompt": "Two ninjas fighting in a forest in Naruto style",
+    "seed": 1050,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_09.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_09.png"
+  },
+  {
+    "index": 10,
+    "prompt": "An astronaut walking on Mars in Naruto style",
+    "seed": 1051,
+    "base": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/base/base_10.png",
+    "finetuned": "/content/drive/MyDrive/sdxl_naruto_locon_text_lora/comparison_10/locon_text_lora/locon_text_lora_10.png"
+  }
+]
